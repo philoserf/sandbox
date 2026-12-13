@@ -61,6 +61,7 @@ params:
   social:
     github: "https://example.com/widsith"
     mastodon: "https://example.com/@widsith"
+    bluesky: "https://example.com/profile/widsith"
 
 menus:
   main:
